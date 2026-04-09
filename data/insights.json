@@ -1,0 +1,135 @@
+{
+    "demand_trends": {
+        "labels": [
+            "Jan",
+            "Feb",
+            "Mar",
+            "Apr",
+            "May",
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+        ],
+        "actual": [
+            0,
+            0,
+            0,
+            320,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        "predicted": [
+            320.0,
+            320.0,
+            320.0,
+            320.0,
+            320.0,
+            320.0,
+            320.0,
+            320.0,
+            320.0,
+            320.0,
+            320.0,
+            320.0
+        ]
+    },
+    "location_popularity": [
+        {
+            "name": "Bangalore",
+            "bookings": 73,
+            "tier": "Regular"
+        },
+        {
+            "name": "Manali",
+            "bookings": 73,
+            "tier": "Regular"
+        },
+        {
+            "name": "Jaipur",
+            "bookings": 65,
+            "tier": "High"
+        },
+        {
+            "name": "Goa",
+            "bookings": 55,
+            "tier": "Regular"
+        },
+        {
+            "name": "Kerala",
+            "bookings": 54,
+            "tier": "Regular"
+        }
+    ],
+    "pricing_model": [
+        {
+            "month": "Jan",
+            "multiplier": 1.0,
+            "suggested_price_adjustment": "0.0%"
+        },
+        {
+            "month": "Feb",
+            "multiplier": 1.0,
+            "suggested_price_adjustment": "0.0%"
+        },
+        {
+            "month": "Mar",
+            "multiplier": 1.0,
+            "suggested_price_adjustment": "0.0%"
+        },
+        {
+            "month": "Apr",
+            "multiplier": 1.0,
+            "suggested_price_adjustment": "0.0%"
+        },
+        {
+            "month": "May",
+            "multiplier": 1.0,
+            "suggested_price_adjustment": "0.0%"
+        },
+        {
+            "month": "Jun",
+            "multiplier": 1.0,
+            "suggested_price_adjustment": "0.0%"
+        },
+        {
+            "month": "Jul",
+            "multiplier": 1.0,
+            "suggested_price_adjustment": "0.0%"
+        },
+        {
+            "month": "Aug",
+            "multiplier": 1.0,
+            "suggested_price_adjustment": "0.0%"
+        },
+        {
+            "month": "Sep",
+            "multiplier": 1.0,
+            "suggested_price_adjustment": "0.0%"
+        },
+        {
+            "month": "Oct",
+            "multiplier": 1.0,
+            "suggested_price_adjustment": "0.0%"
+        },
+        {
+            "month": "Nov",
+            "multiplier": 1.0,
+            "suggested_price_adjustment": "0.0%"
+        },
+        {
+            "month": "Dec",
+            "multiplier": 1.0,
+            "suggested_price_adjustment": "0.0%"
+        }
+    ]
+}

@@ -1,0 +1,82 @@
+:root {
+  /* Sunset Dune Palette */
+  --primary: #C0603A;      /* Terracotta */
+  --accent: #D4724E;       /* Warm Orange */
+  --bg: #FAF5F0;           /* Cream */
+  --sage-light: #D6E5D0;   /* Sage Light */
+  --sage-dark: #4A7C59;    /* Forest Green (Sage Dark) */
+  --text-main: #1A0F0A;    /* Earth Brown */
+  --text-muted: #5C4B44;   /* Sandstone */
+  --white: #ffffff;
+  
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  --radius: 16px;
+  --transition: all 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Outfit', 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: inherit;
+  transition: var(--transition);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Premium Button */
+.btn-primary {
+  background-color: var(--primary);
+  color: var(--white);
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  box-shadow: 0 4px 15px rgba(192, 96, 58, 0.3);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(192, 96, 58, 0.4);
+}
+
+.btn-secondary {
+  background-color: var(--sage-light);
+  color: var(--sage-dark);
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+}
+
+.btn-secondary:hover {
+  background-color: #c9d8c3;
+}
